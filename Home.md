@@ -1,0 +1,4 @@
+Welcome to the Weather-Project wiki!
+
+I retired last year after a career in banking and marketing.  I was a bit apprehensive, not having my days planned for me or 
+consumed by meetings and conference calls.  What do I do with myself?  About that time I became familiar with SheCodes and on a whim took the free coding course.  I felt this was a path that might open up a new opportunity for me, a second career that would allow me to take on free lance web design at a pace that I could control.  I'm excited to learn a new skill and to remain viable at this point in  my life and look forward to continuing my quest for knowledge with the React workshop.
